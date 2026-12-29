@@ -31,7 +31,7 @@ Use esta skill para evoluir o modelo de dados sem perda de registros do usuário
    - Restaurar backup **substituindo todos os dados** existentes, somente após confirmação explícita do usuário, em uma **única transação** atômica.
 3. **Testar migração:**
    - Criar teste cobrindo upgrade a partir de dados simulados da versão anterior (preservando valores em `MoneyCents`, UUIDs, datas `"YYYY-MM-DD"` e relacionamentos).
-   - Comando de teste: `npm run test` — `[Pendente — scaffold do MVP]`.
+   - Comando de teste: `npm run test`.
 4. **Plano de contingência (sem downgrade de schema):**
    - **Não há downgrade de schema** no IndexedDB/Dexie: em caso de problema após uma migração publicada, o rollback é feito publicando uma **nova versão corretiva** (`N + 2`), nunca revertendo para um schema anterior.
    - Recomendar exportação de backup JSON antes de upgrades críticos e garantir transação única atômica na restauração.

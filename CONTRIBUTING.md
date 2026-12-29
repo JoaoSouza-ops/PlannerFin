@@ -32,10 +32,12 @@ npm install
 
 1. Crie uma branch a partir de `main` (ex.: `feat/credit-card-engine` ou `fix/account-balance-cutoff`).
 2. Mantenha o escopo do PR focado e pequeno.
-3. Rode as verificações ativas antes de abrir o PR:
+3. Rode todas as verificações antes de abrir o PR:
    - `npm run check:hygiene`
    - `npm run format:check`
    - `npm run lint`
-   - _(Pendentes até o scaffold do MVP: `npm run typecheck`, `npm run test`, `npm run build`)_
+   - `npm run typecheck`
+   - `npm run test`
+   - `npm run build`
 4. Se uma decisão arquitetural relevante for tomada, registre um novo ADR em `docs/adr/` usando `docs/adr/0000-template.md`.
 5. Nunca inclua dados pessoais, arquivos `.env`, links `file:///` ou chaves de assinatura Android.

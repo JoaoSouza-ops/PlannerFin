@@ -30,11 +30,10 @@ Use esta skill para garantir precisão contábil absoluta em centavos inteiros (
    - **Investimentos:** aporte e resgate atômicos mantendo Patrimônio Total constante; aporte contabilizado no pilar _Investimentos e Dívidas_.
    - **Dívidas com juros:** Tabela Price (ajuste de centavos na última parcela para zerar saldo principal) e Acordo Fixo (nunca gerar saldo devedor negativo).
 4. **Executar a suíte de testes:**
-   - Comando: `npm run test` — **`[Pendente — será criado no scaffold do MVP]`**.
-   - Enquanto o runner ainda não existir, valide a completude da matriz de cenários contra `docs/business-rules.md`.
+   - Comando: `npm run test`.
 
 ## Critério de Saída
 
 - Todos os cenários de borda aplicáveis ao escopo alterado estão cobertos por testes determinísticos (datas civis `"YYYY-MM-DD"`, sem dependência de fuso horário local ou relógio do sistema — injetar datas explicitamente).
 - Todos os exemplos numéricos de `docs/business-rules.md` reproduzem o valor exato em centavos.
-- Quando `npm run test` estiver ativo, a suíte passa 100% sem skips ou warnings.
+- A suíte (`npm run test`) passa 100% sem skips ou warnings.

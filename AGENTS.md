@@ -21,19 +21,15 @@ Aplicativo open-source de planejamento financeiro pessoal, **Web-first (PWA)** e
 
 ## Comandos
 
-### Ativos (governança)
-
+- `npm run dev` — servidor local de desenvolvimento (Vite)
+- `npm run build` — build de produção (Vite)
+- `npm run preview` — pré-visualização local do build de produção
+- `npm run typecheck` — verificação de tipos (`tsc --noEmit`, `tsconfig.domain.json` e `tsconfig.node.json`)
+- `npm run test` — execução da suíte Vitest (`vitest run`)
 - `npm run format:check` — verifica formatação Prettier
 - `npm run format` — formata arquivos com Prettier
 - `npm run lint` — executa ESLint (Flat Config + limites de camadas)
 - `npm run check:hygiene` — bloqueia links `file:///`, caminhos locais de usuário, arquivos `.env` e chaves Android versionados (incluindo `android/`, exceto saídas de build)
-
-### Pendentes (serão criados no scaffold do MVP)
-
-- `npm run dev` — `[Pendente]` servidor local de desenvolvimento
-- `npm run typecheck` — `[Pendente]` verificação de tipos (`tsc --noEmit` + `tsc -p tsconfig.domain.json --noEmit`) sobre `src/`
-- `npm run test` — `[Pendente]` execução da suíte Vitest
-- `npm run build` — `[Pendente]` build de produção PWA
 
 ## Arquitetura e Limites entre Camadas
 
@@ -64,7 +60,7 @@ src/i18n/       → Dicionários `i18next` (apenas `pt-BR` obrigatório no MVP; 
 Uma tarefa só está pronta quando:
 
 - Atende integralmente a `docs/business-rules.md` (sem introduzir divergências silenciosas).
-- Passa em todas as verificações ativas (`format:check`, `lint`, `check:hygiene` e, quando criados, `typecheck`, `test` e `build`).
+- Passa em todas as verificações ativas (`check:hygiene`, `format:check`, `lint`, `typecheck`, `test` e `build`).
 - Cobre casos de borda com testes quando tocar em `src/domain/` ou `src/data/`.
 - Atualiza `docs/adr/` se houver nova decisão arquitetural relevante.
 

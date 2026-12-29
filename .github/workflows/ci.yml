@@ -14,7 +14,7 @@ concurrency:
 
 jobs:
   quality:
-    name: Hygiene, Format & Lint
+    name: Quality, Typecheck, Test & Build
     runs-on: ubuntu-latest
     permissions:
       contents: read
@@ -41,10 +41,14 @@ jobs:
       - name: Run linter (ESLint)
         run: npm run lint
 
-      # Pendente: adicionar typecheck, test e build quando o scaffold do MVP (src/) for criado.
-      - name: Report pending MVP application checks
-        run: |
-          echo "::notice title=Pending MVP Checks::typecheck, test, and build are not configured yet because application code (src/) has not been scaffolded."
+      - name: Run typecheck (TypeScript)
+        run: npm run typecheck
+
+      - name: Run unit tests (Vitest)
+        run: npm run test
+
+      - name: Build application (Vite)
+        run: npm run build
 
   commitlint:
     name: Conventional Commits

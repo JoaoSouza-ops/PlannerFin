@@ -2,7 +2,7 @@
 
 Aplicativo open-source de planejamento financeiro pessoal — **Web-first (PWA)** com preparação para **Android (Google Play Store)** via Capacitor, armazenamento **offline-first** e precisão contábil em centavos inteiros.
 
-> **Status atual:** Fase de governança e especificação concluída. O código da aplicação (MVP v1.0) ainda será inicializado.
+> **Status atual:** Governança, especificação e esqueleto técnico inicial (Vite, React, TypeScript e Vitest) concluídos. As funcionalidades do MVP v1.0 ainda serão implementadas.
 
 ## Escopo do MVP (v1.0)
 
@@ -32,22 +32,17 @@ Módulos previstos para o **Pós-MVP**: Investimentos (aportes/resgates atômico
 
 ## Comandos
 
-### Ativos hoje (governança)
-
 ```bash
 npm install
+npm run dev
+npm run check:hygiene
 npm run format:check
 npm run format
 npm run lint
-npm run check:hygiene
+npm run typecheck
+npm run test
+npm run build
 ```
-
-### Pendentes (scaffold do MVP)
-
-- `npm run dev` — `[Pendente]`
-- `npm run typecheck` — `[Pendente]`
-- `npm run test` — `[Pendente]`
-- `npm run build` — `[Pendente]`
 
 ## Licença
 

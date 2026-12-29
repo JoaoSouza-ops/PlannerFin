@@ -102,7 +102,7 @@ export default defineConfig([
   js.configs.recommended,
   ...tseslint.configs.recommended,
   {
-    files: ['**/*.{js,mjs,cjs}'],
+    files: ['**/*.{js,mjs,cjs}', '*.config.ts'],
     languageOptions: {
       globals: {
         ...globals.node,

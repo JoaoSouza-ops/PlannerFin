@@ -24,9 +24,9 @@ description: >-
 3. **Executar verificações obrigatórias antes da release:**
    - `npm run check:hygiene` (zero `file:///`, caminhos locais de usuário, `.env` ou chaves Android, inclusive em `android/` exceto saídas de build).
    - `npm run format:check` e `npm run lint`.
-   - `npm run typecheck` — `[Pendente — scaffold do MVP]`.
-   - `npm run test` — `[Pendente — scaffold do MVP]`.
-   - `npm run build` — `[Pendente — scaffold do MVP]`.
+   - `npm run typecheck`.
+   - `npm run test`.
+   - `npm run build`.
 4. **Checklist específico por plataforma:**
    - **Web / PWA:** validar manifesto, ícones, funcionamento offline e ausência de erros no console.
    - **Android / Play Store (pós-MVP):** validar build `.aab` assinado localmente (nunca commitar keystore), incremento de `versionCode`, `docs/PRIVACY.md` atualizado com a seção Data Safety e teste em faixa de teste interno antes de produção.
