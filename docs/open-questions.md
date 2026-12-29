@@ -16,6 +16,8 @@ Este documento registra os achados da revisão de governança que ainda não for
    - Definir gatilhos concretos para o que configura uma _"decisão arquitetural relevante"_ em `docs/adr/` (ex.: estratégia de estado, roteamento, formato de backup, troca de lib).
 3. **Fronteiras entre as demais camadas arquiteturais:**
    - Definir regras de dependência (e eventual enforcement no ESLint) entre `src/data/`, `src/components/`, `src/features/` e `src/i18n/`, além do local canônico de schemas Zod e helpers compartilhados.
+4. **Atualização do ESLint para a versão 10 (após o esqueleto):**
+   - Atualizar `eslint` e `@eslint/js` juntos para a versão `10` depois do esqueleto, verificando a compatibilidade dos plugins (`typescript-eslint`, `eslint-plugin-react-hooks`, `eslint-plugin-jsx-a11y` e `eslint-config-prettier`).
 
 ---
 
