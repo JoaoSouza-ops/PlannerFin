@@ -15,7 +15,11 @@ Este documento consolida todas as regras de negócio, fórmulas, casos de borda 
 
 ## 2. Representação Monetária, Datas e IDs
 
-- **Dinheiro:** todos os valores monetários são armazenados, somados, subtraídos e comparados em **centavos inteiros** (`MoneyCents`, inteiro seguro em JavaScript). Percentuais e taxas podem usar `number`, mas todo resultado monetário derivado deve ser arredondado para centavos inteiros por uma única função centralizada (**meio para cima, em valor absoluto** — _half away from zero_). A conversão para texto formatado ocorre somente na interface via `Intl.NumberFormat`.
+- **Dinheiro:** todos os valores monetários são armazenados, somados, subtraídos e comparados em **centavos inteiros** (`MoneyCents`), sempre como **inteiros seguros** (`Number.isSafeInteger`).
+  - Valores informados em lançamentos e compras devem ser **maiores que zero** (`> 0`); o **tipo** do registro define se a movimentação é entrada, saída ou estorno _(o comportamento detalhado de estorno nas fórmulas permanece em aberto para especificação posterior)_.
+  - **Saldos e sobras podem ser negativos** (ex.: saldo em conta, saldo de caixa e sobra do orçamento).
+  - Percentuais e taxas podem usar `number`, mas todo resultado monetário derivado deve ser arredondado para centavos inteiros por uma única função centralizada (**meio para cima, em valor absoluto** — _half away from zero_). A conversão para texto formatado ocorre somente na interface via `Intl.NumberFormat`.
+- **Percentuais no domínio:** representados como **razões** (`0.8` = `80%`, `0.02` = `2%`). A formatação para exibição percentual fica exclusivamente na camada de interface.
 - **Datas de negócio:** todas as datas de negócio são **datas civis** no formato `"YYYY-MM-DD"`, sem fuso horário.
 - **Identificadores:** todos os IDs de entidades são **UUIDs**.
 
