@@ -1,0 +1,54 @@
+# Dependências e builds
+node_modules/
+dist/
+dist-ssr/
+coverage/
+*.local
+
+# Variáveis de ambiente e segredos (manter apenas .env.example)
+.env
+.env.*
+!.env.example
+
+# Chaves de assinatura Android e credenciais de publicação (Play Store)
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.pem
+*.key
+keystore.properties
+key.properties
+google-services.json
+service-account*.json
+play-store-*.json
+
+# Artefatos de build Android / Capacitor / Gradle
+android/.gradle/
+android/local.properties
+android/app/build/
+android/app/release/
+android/build/
+android/capacitor-cordova-android-plugins/
+*.apk
+*.aab
+
+# Logs e caches
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.eslintcache
+.vite/
+
+# Sistema operacional e editores
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?

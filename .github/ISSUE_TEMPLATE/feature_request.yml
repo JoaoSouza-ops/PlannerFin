@@ -1,0 +1,33 @@
+name: Sugestão de Melhoria
+description: Proponha uma nova funcionalidade ou melhoria de experiência.
+title: '[Feature]: '
+labels: ['enhancement']
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Antes de abrir uma sugestão, confira o escopo atual do MVP e do roadmap em `docs/implementation-plan.md`.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Qual problema você quer resolver?
+      description: Explique a necessidade ou dor do usuário.
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Solução proposta
+      description: Como você imagina o comportamento ou fluxo ideal?
+    validations:
+      required: true
+
+  - type: textarea
+    id: business-impact
+    attributes:
+      label: Impacto nas regras financeiras (opcional)
+      description: Esta sugestão altera algum cálculo documentado em docs/business-rules.md?
+    validations:
+      required: false

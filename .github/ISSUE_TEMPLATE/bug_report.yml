@@ -1,0 +1,48 @@
+name: Relato de Bug
+description: Reporte um comportamento incorreto ou erro de cálculo no aplicativo.
+title: '[Bug]: '
+labels: ['bug']
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado por ajudar a melhorar o projeto!
+        **Atenção:** não inclua dados pessoais ou financeiros reais (use valores fictícios) e não reporte vulnerabilidades de segurança aqui — consulte `SECURITY.md`.
+
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Plataforma
+      options:
+        - Web (Desktop)
+        - Web (Mobile / PWA)
+        - Android (Play Store)
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: O que aconteceu?
+      description: Descreva o problema de forma clara. Se envolver cálculos, inclua um exemplo numérico fictício.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Passos para reproduzir
+      placeholder: |
+        1. Acesse ...
+        2. Cadastre ...
+        3. Observe o erro em ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Comportamento esperado
+      description: O que deveria acontecer segundo docs/business-rules.md?
+    validations:
+      required: true
